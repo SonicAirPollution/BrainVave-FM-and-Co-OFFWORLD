@@ -7,5 +7,6 @@
   "sounds": "none",
   "image": "docs/card.png",
   "color": "#40E7C2",
-  "cheat": "https://github.com/SonicAirPollution/BrainVave-FM-and-Co-OFFWORLD/blob/main/USER-GUIDE.md"
+  "cheat": "https://github.com/SonicAirPollution/BrainVave-FM-and-Co-OFFWORLD/blob/main/USER-GUIDE.md",
+  "verify": "hub-d3bba5c9"
 }
