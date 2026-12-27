@@ -1,0 +1,90 @@
+master 4096
+wait 1000
+expect brainvave_view 1
+expect bv_playing 0
+expect bv_center 20000
+expect bv_beat 783
+wav silent.wav
+wait 500
+wavstop
+expect peak_db_max -120
+tap PLAY
+wait 1000
+expect bv_playing 1
+shot brain-live.png
+tap SEQ
+spin ALGO 100
+wait 500
+press HOME
+press GLO
+wait 80
+release GLO
+release HOME
+wait 250
+expect brainvave_view 0
+expect harmony_percent 100
+tap PLAY
+expect drone 1
+key 7 down 100
+key 11 down 100
+key 14 down 95
+wait 4000
+key 7 up
+key 11 up
+key 14 up
+wait 1000
+expect voices 4
+expect deep 48
+expect harmony_hz 10000
+wav cinematic.wav
+wait 5000
+wavstop
+expect peak_db_min -35
+shot offworld-live.png
+press HOME
+press GLO
+wait 80
+release GLO
+release HOME
+wait 250
+expect brainvave_view 1
+expect bv_playing 1
+expect voices 4
+tap FX
+wait 3000
+expect bv_playing 0
+expect harmony_percent 0
+expect harmony_ratio 10000
+press HOME
+press GLO
+wait 80
+release GLO
+release HOME
+wait 250
+expect brainvave_view 0
+press REC
+wait 1100
+release REC
+tap PLAY
+wait 10000
+expect voices 0
+turn PRESET 1
+wait 4500
+expect dirty 0
+expect preset 1
+reboot
+wait 1000
+expect brainvave_view 1
+expect bv_playing 0
+expect preset 1
+press HOME
+press GLO
+wait 80
+release GLO
+release HOME
+wait 300
+expect brainvave_view 0
+expect voices 0
+expect preset 1
+shot offworld-preset.png
+

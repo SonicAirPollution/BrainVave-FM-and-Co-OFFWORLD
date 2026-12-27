@@ -1,0 +1,31 @@
+master 4096
+wait 1000
+tap PLAY
+wait 500
+expect pitch_mask_matches 1
+expect pitch_mask_any 1
+turn K1 14
+wait 500
+expect pitch_mask_matches 1
+expect pitch_mask_partial 1
+tap EDIT
+wait 500
+expect pitch_mask_matches 1
+press HOME
+press GLO
+wait 80
+release GLO
+release HOME
+wait 500
+expect brainvave_view 0
+expect pitch_mask_matches 1
+expect pitch_mask_any 1
+expect pitch_mask_partial 1
+key 7 down 100
+wait 500
+expect pitch_mask_matches 1
+expect sounding 128
+key 7 up
+wait 500
+expect pitch_mask_matches 1
+expect sounding 0

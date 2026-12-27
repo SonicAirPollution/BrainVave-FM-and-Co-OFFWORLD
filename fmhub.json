@@ -1,0 +1,11 @@
+{
+  "displayname": "BrainVave FM & Co. - OFFWORLD",
+  "author": "SonicAirPollution",
+  "what": "Beta: OFFWORLD cinematic brass, night-city scenes, eight voices and MEMORY freeze meet BrainVave stereo beats, ocean noise, physical rain and wind, 29 automation lanes and carrier-following harmony.",
+  "kinds": ["synth"],
+  "devices": ["m-vave-fm-1"],
+  "sounds": "none",
+  "image": "docs/card.png",
+  "color": "#40E7C2",
+  "cheat": "https://github.com/SonicAirPollution/BrainVave-FM-and-Co-OFFWORLD/blob/main/USER-GUIDE.md"
+}

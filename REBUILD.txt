@@ -1,0 +1,1 @@
+MPL-2.0 combined source. Use Python 3 and fm1-base toolchain per base/docs. Native tested build used exact app/build/gen headers, build.generate=lambda:None, build.py app (no --release); from source root with JIELI_TOOLCHAIN and AC79_SDK set. Original credits and notices retained.

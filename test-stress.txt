@@ -1,0 +1,67 @@
+master 4096
+wait 1000
+tap HOME
+spin ALGO 5
+spin K3 2
+spin K4 55
+tap ARP
+spin K1 65
+tap LFO
+spin K1 75
+tap HOME
+tap PLAY
+wait 1000
+expect bv_playing 1
+press HOME
+press GLO
+wait 80
+release GLO
+release HOME
+wait 250
+expect brainvave_view 0
+turn K3 60 20
+turn K4 120 90
+key 0 down 100
+key 4 down 100
+key 7 down 100
+key 9 down 100
+key 11 down 100
+key 14 down 100
+key 17 down 100
+key 21 down 100
+wait 3000
+expect voices 8
+wav full-weather-eight.wav
+wait 5000
+wavstop
+expect peak_db_min -35
+expect peak_db_max -1
+shot stress.png
+tap REC
+expect memory 1
+wait 3000
+tap REC
+expect memory 0
+key 0 up
+key 4 up
+key 7 up
+key 9 up
+key 11 up
+key 14 up
+key 17 up
+key 21 up
+wait 8000
+expect voices 0
+press HOME
+press GLO
+wait 80
+release GLO
+release HOME
+wait 250
+expect brainvave_view 1
+expect bv_playing 1
+usbwav usb-weather.wav
+wait 1000
+usbwavstop
+tap FX
+expect bv_playing 0

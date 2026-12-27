@@ -1,0 +1,14 @@
+  ok pitch_mask_matches == 1
+  ok pitch_mask_any == 1
+  ok pitch_mask_matches == 1
+  ok pitch_mask_partial == 1
+  ok pitch_mask_matches == 1
+  ok brainvave_view == 0
+  ok pitch_mask_matches == 1
+  ok pitch_mask_any == 1
+  ok pitch_mask_partial == 1
+  ok pitch_mask_matches == 1
+  ok sounding == 128
+  ok pitch_mask_matches == 1
+  ok sounding == 0
+host: 5412 ms simulated, 205 blits, render 0.0% of real time (host CPU)

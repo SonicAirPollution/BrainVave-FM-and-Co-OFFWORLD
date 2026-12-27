@@ -1,0 +1,28 @@
+/dev/vda
+warning: /work/app/fm1.toml screenshot: site/img/screen-main.png: no such file in /work: firmware.json goes without it, and a release build refuses (docs/FIRMWARE-JSON.md)
+loader: image 15976 B at 0x1c0a800, bss end 0x1c15f70
+loader: ota.bin 13660 B
+In file included from base/device/unity.c:588:
+app/app.c:2181:31: warning: unused variable 'pkt' [-Wunused-variable]
+    uint32_t now = plat_ms(), pkt, k;
+                              ^
+app/app.c:2182:9: warning: unused variable 'port' [-Wunused-variable]
+    int port;
+        ^
+2 warnings generated.
+  ok    .ram_text: 1231 insns, no calls
+  ok    no 64-bit multiply inlined beside a load
+  ok    no soft-double routines (single-precision FPU only)
+  ok    image 226832 B; RAM code .ram_text 4016 B of 32768; RAM .data+.bss 64124 B of 98304; pool 322172 B of 344064
+  ok    register access: felucca-bsp only (device/, include/ and the app clean)
+parts    USB audio in, USB audio out, the second core, velocity, pressure, the screen reader, screen mirroring, backup and restore  (not built in: Bluetooth MIDI, Bluetooth MIDI devices, Bluetooth audio, USB MIDI host, USB disk mode, the SD card, WiFi, a resource region, companion services, WiFi (own stack), Ableton Link (GPL-3.0-only), WiFi access point (MODE AP), WiFi MODE JANK (open, no keys))
+app      /work/app/build/brainvave-offworld.bin  226832 B
+loader   /work/app/build/loader/ota.bin  13660 B
+package  /work/app/build/brainvave-offworld.fwsc  616816 B, identity FM-1_64400
+build    26100416  (FM1B_BUILD: the build a crash record names, fm1_remote.py crashes)
+about    /work/app/build/firmware.json  (for firmware hubs)
+SIZE brainvave-offworld.fwsc 616816
+150+1 records in
+150+1 records out
+DONE
+[  155.537095] reboot: Power down

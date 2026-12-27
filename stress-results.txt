@@ -1,0 +1,12 @@
+  ok bv_playing == 1
+  ok brainvave_view == 0
+  ok voices == 8
+  ok peak -11.4 dBFS (min -35)
+  ok peak -11.4 dBFS (max -1)
+  ok memory == 1
+  ok memory == 0
+  ok voices == 0
+  ok brainvave_view == 1
+  ok bv_playing == 1
+  ok bv_playing == 0
+host: 35393 ms simulated, 1098 blits, render 0.0% of real time (host CPU)

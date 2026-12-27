@@ -1,0 +1,29 @@
+master 4096
+wait 1000
+tap PLAY
+press HOME
+press GLO
+wait 70
+release GLO
+release HOME
+wait 250
+expect brainvave_view 0
+expect pitch_mask_matches 1
+expect pitch_mask_any 1
+expect pitch_mask_partial 1
+key 7 down 100
+wait 250
+expect sounding 128
+leds
+key 7 up
+wait 250
+expect sounding 0
+leds
+tap PLAY
+key 7 down 100
+wait 250
+key 7 up
+wait 250
+expect sounding 128
+expect latched 128
+leds

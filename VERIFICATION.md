@@ -1,0 +1,4 @@
+# OFFWORLD 0.1.2 verification
+Native FWSC: 616816 bytes, FM-1_64400, build 26100416, SHA-256 6e20bae8579c23c3afe92daebf7f57ff41a49a8431e9125f7f382d66dd8b50cf. Parser accepted without force.
+ok    image 226832 B; RAM code .ram_text 4016 B of 32768; RAM .data+.bss 64124 B of 98304; pool 322172 B of 344064
+Fix: actual OFFWORLD app_frame branch now calls bv_pitch_publish(2), not 0; native matrix still merges guide with original key states. Host runs the actual 16-phase buffer publisher with physical LED positions extracted from FM1_KEYMAP. 29 integration, 11 stress, 8 LED, 13 pitch-fade assertions passed. Negative regression with the old call specifically failed the three pitch-mask checks. Original LED note states retained. Rob confirmed the corrected 0.1.2 build works perfectly and round trips to stock V15 and another custom firmware on 27 December 2026. Individual worst-case CPU and hardware revision measurements remain unverified.

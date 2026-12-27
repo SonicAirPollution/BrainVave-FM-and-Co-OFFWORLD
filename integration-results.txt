@@ -1,0 +1,30 @@
+  ok brainvave_view == 1
+  ok bv_playing == 0
+  ok bv_center == 20000
+  ok bv_beat == 783
+  ok peak -180.0 dBFS (max -120)
+  ok bv_playing == 1
+  ok brainvave_view == 0
+  ok harmony_percent == 100
+  ok drone == 1
+  ok voices == 4
+  ok deep == 48
+  ok harmony_hz == 10000
+  ok peak -21.0 dBFS (min -35)
+  ok brainvave_view == 1
+  ok bv_playing == 1
+  ok voices == 4
+  ok bv_playing == 0
+  ok harmony_percent == 0
+  ok harmony_ratio == 10000
+  ok brainvave_view == 0
+  ok voices == 0
+  ok dirty == 0
+  ok preset == 1
+  ok brainvave_view == 1
+  ok bv_playing == 0
+  ok preset == 1
+  ok brainvave_view == 0
+  ok voices == 0
+  ok preset == 1
+host: 34539 ms simulated, 1004 blits, render 0.0% of real time (host CPU)

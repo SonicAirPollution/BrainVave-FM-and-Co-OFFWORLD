@@ -1,0 +1,12 @@
+  ok brainvave_view == 0
+  ok pitch_mask_matches == 1
+  ok pitch_mask_any == 1
+  ok pitch_mask_partial == 1
+  ok sounding == 128
+  leds: buttons | white ....#........... black ...........
+  ok sounding == 0
+  leds: buttons | white ................ black ...........
+  ok sounding == 128
+  ok latched == 128
+  leds: buttons PLAY | white ....#........... black ...........
+host: 2536 ms simulated, 92 blits, render 0.0% of real time (host CPU)
